@@ -1,0 +1,148 @@
+{
+  "environment": {
+    "python": "3.11.17",
+    "opencv": "4.10.0",
+    "threads": 16,
+    "gui": "Win32",
+    "backend": "CPU"
+  },
+  "playback": {
+    "source": "4.mp4",
+    "source_start_frame": 334,
+    "frames": 72,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "source_fps": 25,
+    "clip_codec": "MJPG",
+    "wait_key_ms": 83,
+    "runs": {
+      "lbp": {
+        "frames": 72,
+        "display_fps": 5.966,
+        "last_hud_fps": 6.555,
+        "last_30_measured_fps": 6.555,
+        "display_interval_ms": {
+          "p50": 151.817,
+          "p95": 177.713
+        },
+        "inference_ms": {
+          "p50": 40.904,
+          "p95": 60.311
+        },
+        "hud_draw_ms": {
+          "p50": 0.643,
+          "p95": 0.736
+        }
+      },
+      "yolox": {
+        "frames": 72,
+        "display_fps": 2.888,
+        "last_hud_fps": 2.381,
+        "last_30_measured_fps": 2.381,
+        "display_interval_ms": {
+          "p50": 276.79,
+          "p95": 584.363
+        },
+        "inference_ms": {
+          "p50": 163.572,
+          "p95": 188.921
+        },
+        "hud_draw_ms": {
+          "p50": 0.647,
+          "p95": 0.825
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "status": "passed",
+      "description": "真实 Win32 窗口下，LBP 与 YOLOX 均连续显示 72 帧并在文件读取结束后退出。"
+    },
+    {
+      "status": "passed",
+      "description": "每帧检测器、帧序号和框数与实际推理输出一致，最近 30 个显示间隔的 FPS 与独立计时一致。"
+    },
+    {
+      "status": "passed",
+      "description": "模拟按 q 后退出，确认释放视频和窗口。视频打开失败和首帧读取失败均释放资源并报告错误。"
+    },
+    {
+      "status": "passed",
+      "description": "验证 4K 横屏、竖屏和小尺寸画面的状态叠加，包含零框和首帧 FPS 未知的显示。"
+    },
+    {
+      "status": "passed",
+      "description": "两种检测器复跑原 12 帧和留出 8 帧，逐帧检测框集合和一对一匹配均通过核对。"
+    },
+    {
+      "status": "passed",
+      "description": "原始 LBP 报告、逐帧数据和对照图片的 SHA-256 核对通过。"
+    }
+  ],
+  "accuracy": [
+    {
+      "detector": "lbp",
+      "sample": "replay",
+      "frames": 12,
+      "metrics": {
+        "tp": 0,
+        "fp": 16,
+        "fn": 53,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "frames_with_different_prediction_list_order": 1
+    },
+    {
+      "detector": "yolox",
+      "sample": "replay",
+      "frames": 12,
+      "metrics": {
+        "tp": 43,
+        "fp": 2,
+        "fn": 10,
+        "precision": 0.9555555555555556,
+        "recall": 0.8113207547169812,
+        "f1": 0.8775510204081632
+      },
+      "frames_with_different_prediction_list_order": 0
+    },
+    {
+      "detector": "lbp",
+      "sample": "holdout",
+      "frames": 8,
+      "metrics": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 21,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "frames_with_different_prediction_list_order": 0
+    },
+    {
+      "detector": "yolox",
+      "sample": "holdout",
+      "frames": 8,
+      "metrics": {
+        "tp": 19,
+        "fp": 2,
+        "fn": 2,
+        "precision": 0.9047619047619048,
+        "recall": 0.9047619047619048,
+        "f1": 0.9047619047619048
+      },
+      "frames_with_different_prediction_list_order": 0
+    }
+  ],
+  "original_artifact_sha256": {
+    "report.txt": "e17e8cd9350f757ed59228325fa037619483b901773739e968c03bac06007ad7",
+    "results.json": "b18476e715112ca01fd4d7bec66767b96cc749503b2e4d4bb06ec965a25491c1",
+    "examples.png": "d8e623192f9e3fa0cc0aaeae723a0411432bb94be7f5ec2d70d8785f0170bebe"
+  }
+}

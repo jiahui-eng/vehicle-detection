@@ -1,0 +1,856 @@
+{
+  "method": {
+    "detector": "lbp",
+    "model": "cascade550_1000_25.xml",
+    "model_sha256": "0f5fb75c5c2b2dedf529f6a7aeadb46700fa4b5001fe9aa2400b8d5700a23a82",
+    "annotations": "results.json",
+    "parameters": {
+      "scale_factor": 1.3,
+      "min_neighbors": 5
+    },
+    "iou_threshold": 0.5,
+    "scope": "原图框宽和高均至少 64 像素，框中心位于画面下方 65%。1.mp4 额外排除框中心位于左侧 12.5% 的围栏外区域。适用于标注框与预测框。",
+    "opencv_version": "4.10.0",
+    "timing": "单次预热后计时，含预处理、推理、后处理，解码与显示单独处理。"
+  },
+  "overall": {
+    "tp": 0,
+    "fp": 16,
+    "fn": 53,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "by_video": {
+    "1.mp4": {
+      "tp": 0,
+      "fp": 8,
+      "fn": 26,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "3.mp4": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "4.mp4": {
+      "tp": 0,
+      "fp": 3,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "threeCar.mp4": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 11,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "inference_ms": {
+    "p50": 23.922,
+    "p95": 109.635
+  },
+  "frames": [
+    {
+      "video": "1.mp4",
+      "frame": 413,
+      "time_seconds": 20.65,
+      "width": 3840,
+      "height": 2160,
+      "ground_truth": [
+        [
+          812,
+          1548,
+          256,
+          220
+        ],
+        [
+          828,
+          1484,
+          212,
+          108
+        ],
+        [
+          1116,
+          1436,
+          164,
+          180
+        ],
+        [
+          1120,
+          1480,
+          216,
+          192
+        ],
+        [
+          1236,
+          1548,
+          216,
+          148
+        ],
+        [
+          1216,
+          1584,
+          280,
+          192
+        ],
+        [
+          1168,
+          1308,
+          68,
+          72
+        ],
+        [
+          912,
+          1308,
+          80,
+          76
+        ],
+        [
+          1596,
+          1544,
+          264,
+          240
+        ],
+        [
+          2052,
+          1644,
+          264,
+          188
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            1242,
+            1558,
+            113,
+            113
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            821,
+            1538,
+            122,
+            122
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            836,
+            1468,
+            96,
+            96
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            1592,
+            1524,
+            131,
+            131
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            1148,
+            1487,
+            85,
+            85
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 5,
+        "fn": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 96.632
+    },
+    {
+      "video": "1.mp4",
+      "frame": 1239,
+      "time_seconds": 61.95,
+      "width": 3840,
+      "height": 2160,
+      "ground_truth": [
+        [
+          360,
+          1228,
+          944,
+          336
+        ],
+        [
+          2280,
+          1140,
+          324,
+          240
+        ],
+        [
+          2804,
+          1364,
+          564,
+          340
+        ],
+        [
+          856,
+          872,
+          280,
+          108
+        ],
+        [
+          1168,
+          880,
+          200,
+          88
+        ],
+        [
+          1336,
+          856,
+          100,
+          84
+        ],
+        [
+          1564,
+          876,
+          104,
+          124
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            787,
+            1257,
+            155,
+            155
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 109.193
+    },
+    {
+      "video": "1.mp4",
+      "frame": 2065,
+      "time_seconds": 103.25,
+      "width": 3840,
+      "height": 2160,
+      "ground_truth": [
+        [
+          932,
+          892,
+          160,
+          196
+        ],
+        [
+          924,
+          1004,
+          108,
+          92
+        ],
+        [
+          1096,
+          1024,
+          128,
+          124
+        ],
+        [
+          1184,
+          1012,
+          80,
+          108
+        ],
+        [
+          1104,
+          988,
+          112,
+          68
+        ],
+        [
+          1344,
+          1072,
+          188,
+          152
+        ],
+        [
+          572,
+          1452,
+          1020,
+          316
+        ],
+        [
+          1428,
+          1564,
+          1112,
+          480
+        ],
+        [
+          3344,
+          1416,
+          496,
+          272
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            1087,
+            1021,
+            68,
+            68
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            1360,
+            1068,
+            71,
+            71
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 110.176
+    },
+    {
+      "video": "3.mp4",
+      "frame": 50,
+      "time_seconds": 2.0,
+      "width": 1920,
+      "height": 1080,
+      "ground_truth": [
+        [
+          768,
+          406,
+          370,
+          370
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            768,
+            429,
+            172,
+            172
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 26.65
+    },
+    {
+      "video": "3.mp4",
+      "frame": 150,
+      "time_seconds": 6.0,
+      "width": 1920,
+      "height": 1080,
+      "ground_truth": [
+        [
+          1518,
+          390,
+          360,
+          290
+        ],
+        [
+          766,
+          928,
+          466,
+          152
+        ]
+      ],
+      "predictions": [],
+      "ignored_predictions": [
+        {
+          "box": [
+            648,
+            72,
+            77,
+            77
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            763,
+            235,
+            128,
+            128
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 23.766
+    },
+    {
+      "video": "3.mp4",
+      "frame": 250,
+      "time_seconds": 10.0,
+      "width": 1920,
+      "height": 1080,
+      "ground_truth": [
+        [
+          612,
+          598,
+          464,
+          482
+        ],
+        [
+          1328,
+          682,
+          462,
+          398
+        ],
+        [
+          1812,
+          696,
+          108,
+          286
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            1360,
+            706,
+            218,
+            218
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            599,
+            682,
+            219,
+            219
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 25.877
+    },
+    {
+      "video": "4.mp4",
+      "frame": 278,
+      "time_seconds": 11.12,
+      "width": 1920,
+      "height": 1080,
+      "ground_truth": [
+        [
+          1180,
+          382,
+          336,
+          322
+        ],
+        [
+          0,
+          792,
+          520,
+          288
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            1176,
+            376,
+            159,
+            159
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [
+        {
+          "box": [
+            1166,
+            97,
+            64,
+            64
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            769,
+            182,
+            152,
+            152
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 24.077
+    },
+    {
+      "video": "4.mp4",
+      "frame": 836,
+      "time_seconds": 33.44,
+      "width": 1920,
+      "height": 1080,
+      "ground_truth": [
+        [
+          422,
+          370,
+          274,
+          238
+        ],
+        [
+          0,
+          524,
+          398,
+          350
+        ],
+        [
+          666,
+          702,
+          442,
+          378
+        ],
+        [
+          1328,
+          688,
+          496,
+          392
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            649,
+            717,
+            226,
+            226
+          ],
+          "label": "vehicle",
+          "score": null
+        },
+        {
+          "box": [
+            1343,
+            705,
+            218,
+            218
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [
+        {
+          "box": [
+            1116,
+            196,
+            92,
+            92
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 22.072
+    },
+    {
+      "video": "4.mp4",
+      "frame": 1394,
+      "time_seconds": 55.76,
+      "width": 1920,
+      "height": 1080,
+      "ground_truth": [
+        [
+          664,
+          570,
+          400,
+          362
+        ],
+        [
+          622,
+          864,
+          516,
+          216
+        ],
+        [
+          1354,
+          788,
+          524,
+          292
+        ],
+        [
+          0,
+          992,
+          232,
+          88
+        ]
+      ],
+      "predictions": [],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 23.596
+    },
+    {
+      "video": "threeCar.mp4",
+      "frame": 77,
+      "time_seconds": 3.08,
+      "width": 720,
+      "height": 1280,
+      "ground_truth": [
+        [
+          375,
+          431,
+          67,
+          76
+        ],
+        [
+          468,
+          464,
+          76,
+          69
+        ],
+        [
+          0,
+          581,
+          139,
+          132
+        ],
+        [
+          19,
+          1080,
+          263,
+          200
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            47,
+            1102,
+            84,
+            84
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 13.014
+    },
+    {
+      "video": "threeCar.mp4",
+      "frame": 231,
+      "time_seconds": 9.24,
+      "width": 720,
+      "height": 1280,
+      "ground_truth": [
+        [
+          451,
+          504,
+          81,
+          87
+        ],
+        [
+          573,
+          625,
+          147,
+          160
+        ],
+        [
+          335,
+          777,
+          223,
+          420
+        ]
+      ],
+      "predictions": [],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 12.544
+    },
+    {
+      "video": "threeCar.mp4",
+      "frame": 385,
+      "time_seconds": 15.4,
+      "width": 720,
+      "height": 1280,
+      "ground_truth": [
+        [
+          223,
+          517,
+          88,
+          99
+        ],
+        [
+          353,
+          679,
+          139,
+          200
+        ],
+        [
+          581,
+          752,
+          139,
+          289
+        ],
+        [
+          0,
+          1016,
+          159,
+          264
+        ]
+      ],
+      "predictions": [
+        {
+          "box": [
+            346,
+            720,
+            79,
+            79
+          ],
+          "label": "vehicle",
+          "score": null
+        }
+      ],
+      "ignored_predictions": [],
+      "matches": [],
+      "metrics": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "inference_ms": 12.037
+    }
+  ]
+}
